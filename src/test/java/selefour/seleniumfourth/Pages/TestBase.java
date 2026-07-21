@@ -15,7 +15,7 @@ public class TestBase {
 		if(driver==null) {
 		driver = new ChromeDriver();
 
-		System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "C:\\Rajesh\\spring\\workspaces\\seleniumfourthagain\\seleniumfourth\\chromedriver.exe");
 		
 	//	driver.get("https://www.guru99.com/");
 		

@@ -10,6 +10,7 @@ import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
 
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -43,12 +44,15 @@ public class myRediffPageStepDefinition {
 
 //			System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
 	
-	testContextSetup.testBase.driver.get("https://www.rediff.com/");
+	testContextSetup.testBase.driver.get("https://www.amazon.in/");
 	Thread.sleep(10000);
+	WebElement we1=driver.findElement(By.id("//div[@id='nav-link-groceries']"));
+	Actions action=new Actions(testContextSetup.testBase.driver);
+	action.moveToElement(we1).perform();
 	
-	        rediffPage= testContextSetup.pageObjectManager.getRediffPage(testContextSetup.testBase.WebDriverManager());
-	        
-	        rediffPage.user_clicks_on_the_news_tab_on_the_rediff_page();
+//	        rediffPage= testContextSetup.pageObjectManager.getRediffPage(testContextSetup.testBase.WebDriverManager());
+//	        
+//	        rediffPage.user_clicks_on_the_news_tab_on_the_rediff_page();
 	       
 
 //			testContextSetup.driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(4));
