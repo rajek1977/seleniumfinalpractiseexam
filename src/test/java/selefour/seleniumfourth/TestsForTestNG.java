@@ -11,7 +11,7 @@ import selefour.seleniumfourth.CucumberOptions.TestContextSetup;
 
 public class TestsForTestNG {
 	
-	@Test
+	@Test(groups= {"smoke"})
 	public void medicartLogin() throws InterruptedException {
 		
 		System.setProperty("webdriver.chrome.driver", "chromedriver.exe");

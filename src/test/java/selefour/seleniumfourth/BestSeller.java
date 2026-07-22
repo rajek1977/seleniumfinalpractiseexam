@@ -17,65 +17,67 @@ System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
 		
 	    WebDriver driver= new ChromeDriver();
 		
-//		driver.get("https://www.flipkart.com/");
-//		
-//		
-//		
-//		Thread.sleep(3000);
-//		
-//		driver.manage().window().maximize();
-//		
-//		driver.findElement(By.xpath("//span[@role='button' and @class='b3wTlE']")).click();
-//		
-//		Thread.sleep(2000);
-//		
-//		driver.findElement(By.xpath("//input[@title='Search for Products, Brands and More']")).click();
-//		
-//		driver.findElement(By.xpath("//input[@title='Search for Products, Brands and More']")).sendKeys("Samsung mobiles" + Keys.chord(Keys.ENTER));
-//		
-//		Thread.sleep(7000);
-//		
-//		List<WebElement> mobiles= driver.findElements(By.xpath("//div[contains(@class,'col-12-12')]/descendant::a[@target='_blank']"));
-//		
-//		Thread.sleep(7000);
+		driver.get("https://www.flipkart.com/");
 		
-		driver.get("https://grotechminds.com/");
+		
+		
+		Thread.sleep(3000);
 		
 		driver.manage().window().maximize();
 		
-		Thread.sleep(5000);
-		
-		driver.findElement(By.xpath("//div[@id='chat-bot-launcher-button']")).click();
+		driver.findElement(By.xpath("//span[@role='button' and @class='b3wTlE']")).click();
 		
 		Thread.sleep(2000);
 		
+		driver.findElement(By.xpath("//input[@title='Search for Products, Brands and More']")).click();
 		
-		WebElement iframe1= driver.findElement(By.xpath("//iframe[@id='chat-bot-iframe']"));
-		driver.switchTo().frame(iframe1);
+		driver.findElement(By.xpath("//input[@title='Search for Products, Brands and More']")).sendKeys("Samsung mobiles" + Keys.chord(Keys.ENTER));
 		
-		Thread.sleep(2000);
+		Thread.sleep(7000);
 		
-		driver.findElement(By.xpath("//textarea[@id='textInput']")).sendKeys("Rahul");
+		List<WebElement> mobiles= driver.findElements(By.xpath("//div[contains(@class,'col-12-12')]/descendant::a[@target='_blank']"));
 		
-		driver.switchTo().defaultContent();
+		Thread.sleep(7000);
+	    
+	    //frame example below
 		
-		Thread.sleep(2000);
-		
-		driver.findElement(By.xpath("//button[@type='button']")).click();
+//		driver.get("https://grotechminds.com/");
+//		
+//		driver.manage().window().maximize();
+//		
+//		Thread.sleep(5000);
+//		
+//		driver.findElement(By.xpath("//div[@id='chat-bot-launcher-button']")).click();
+//		
+//		Thread.sleep(2000);
+//		
+//		
+//		WebElement iframe1= driver.findElement(By.xpath("//iframe[@id='chat-bot-iframe']"));
+//		driver.switchTo().frame(iframe1);
+//		
+//		Thread.sleep(2000);
+//		
+//		driver.findElement(By.xpath("//textarea[@id='textInput']")).sendKeys("Rahul");
+//		
+//		driver.switchTo().defaultContent();
+//		
+//		Thread.sleep(2000);
+//		
+//		driver.findElement(By.xpath("//button[@type='button']")).click();
 		
         ////iframe[@id="chat-bot-iframe"]		
-//		for(WebElement we:mobiles)
-//		{
-//			if(we.getText().contains("Bestseller"))
-//			{
-//				Thread.sleep(3000);
-//				System.out.println("Best seller text found");
-//				
-////				we.getText().contains("Bestseller")
-//				we.click();
-//				Thread.sleep(3000);
-//			}
-//		}
+		for(WebElement we:mobiles)
+		{
+			if(we.getText().contains("Bestseller"))
+			{
+				Thread.sleep(3000);
+				System.out.println("Best seller text found");
+				
+//				we.getText().contains("Bestseller")
+				we.click();
+				Thread.sleep(3000);
+			}
+		}
 		////div[contains(@class,"train-heading")]
 		//driver.
 		
