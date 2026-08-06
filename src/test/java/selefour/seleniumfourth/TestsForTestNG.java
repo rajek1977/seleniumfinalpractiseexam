@@ -1,14 +1,17 @@
 package selefour.seleniumfourth;
 
 import org.openqa.selenium.By;
+import org.bouncycastle.util.*;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
+import org.testng.Reporter;
 import org.testng.annotations.Test;
 
 import selefour.seleniumfourth.CucumberOptions.TestContextSetup;
 
+@SuppressWarnings("unused")
 public class TestsForTestNG {
 	
 	@Test(groups= {"smoke"})
@@ -38,11 +41,15 @@ public class TestsForTestNG {
 		
 		Assert.assertEquals(quantity, "1");
 		
+		Reporter.log("Cart quantity matched");
+		
 		tests.incrementQty();
 		
 		String totPrice=tests.validateTotalPrice();
 		
 		Assert.assertEquals(totPrice, "Rs. 2,820.00 INR");
+		
+		Reporter.log("Total price validated");
 		
 		System.out.println("Total price correctly reflects as  " + totPrice);
 		

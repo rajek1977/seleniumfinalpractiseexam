@@ -1,0 +1,70 @@
+-------------------------------------------------------------------------------
+Test set: selefour.seleniumfourth.CucumberOptions.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 4, Skipped: 2, Time elapsed: 42.303 s <<< FAILURE! - in selefour.seleniumfourth.CucumberOptions.TestRunner
+Opening of Guru99 web page.user navigates to Guru99 web page  Time elapsed: 26.904 s  <<< ERROR!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='kadence-svg-iconset']"}
+  (Session info: chrome=150.0.7871.188)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8f51c32b2f126b3194a284786e469c32, findElement {using=xpath, value=//span[@class='kadence-svg-iconset']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.188, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56895}, goog:processID: 13444, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56895/devtoo..., se:cdpVersion: 150.0.7871.188, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8f51c32b2f126b3194a284786e469c32
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+	at selefour.seleniumfourth.Pages.Guru99Page.user_clicks_on_the_menu_tab_on_the_guru99_page(Guru99Page.java:21)
+	at selefour.seleniumfourth.stepdifinitions.myStepDefinition.user_navigates_to_guru99_web_page(myStepDefinition.java:49)
+	at ✽.user navigates to Guru99 web page(file:///C:/Rajesh/spring/workspaces/seleniumfourthagain/seleniumfourth/src/test/resources/selefour/seleniumfourth/test5.feature:6)
+
+Opening of Giur99 web page.Opening of Guru99 web page  Time elapsed: 0.026 s  <<< ERROR!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='kadence-svg-iconset']"}
+  (Session info: chrome=150.0.7871.188)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8f51c32b2f126b3194a284786e469c32, findElement {using=xpath, value=//span[@class='kadence-svg-iconset']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.188, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56895}, goog:processID: 13444, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56895/devtoo..., se:cdpVersion: 150.0.7871.188, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8f51c32b2f126b3194a284786e469c32
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+	at selefour.seleniumfourth.Pages.Guru99Page.user_clicks_on_the_menu_tab_on_the_guru99_page(Guru99Page.java:21)
+	at selefour.seleniumfourth.stepdifinitions.myStepDefinition.user_navigates_to_guru99_web_page(myStepDefinition.java:49)
+	at ✽.user navigates to Guru99 web page(file:///C:/Rajesh/spring/workspaces/seleniumfourthagain/seleniumfourth/src/test/resources/selefour/seleniumfourth/test5.feature:6)
+
+Opening of Rediff web page.user navigates to Rediff web page  Time elapsed: 14.259 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "selefour.seleniumfourth.stepdifinitions.myRediffPageStepDefinition.driver" is null
+	at selefour.seleniumfourth.stepdifinitions.myRediffPageStepDefinition.user_navigates_to_rediff_web_page(myRediffPageStepDefinition.java:49)
+	at ✽.user navigates to Rediff web page(file:///C:/Rajesh/spring/workspaces/seleniumfourthagain/seleniumfourth/src/test/resources/selefour/seleniumfourth/test6.feature:6)
+
+Opening of Rediff web page.Opening of Rediff web page  Time elapsed: 0.006 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "selefour.seleniumfourth.stepdifinitions.myRediffPageStepDefinition.driver" is null
+	at selefour.seleniumfourth.stepdifinitions.myRediffPageStepDefinition.user_navigates_to_rediff_web_page(myRediffPageStepDefinition.java:49)
+	at ✽.user navigates to Rediff web page(file:///C:/Rajesh/spring/workspaces/seleniumfourthagain/seleniumfourth/src/test/resources/selefour/seleniumfourth/test6.feature:6)
+

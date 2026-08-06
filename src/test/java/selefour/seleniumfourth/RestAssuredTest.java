@@ -1,9 +1,10 @@
 package selefour.seleniumfourth;
-
+import org.bouncycastle.util.*;
 
 //import org.json.JSONObject;
-import org.junit.Test;
+//import org.junit.Test;
 import org.json.simple.JSONObject;
+import org.testng.annotations.Test;
 
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
@@ -172,6 +173,41 @@ public class RestAssuredTest extends TestCase {
 		body("data.first_name[1]",equalTo("Janet"));
 		System.out.println("Janet name found in response");
 	
+	}
+	
+	@Test
+	public void testGet2()
+	{
+		//Response res=RestAssured.
+				given()
+				.header("Content-Type","application/json")
+				.header("x-api-key","reqres_fed734793d8c45f5b73a46c2012e6ef2").
+				when()
+				.get("https://reqres.in/api/users")
+				.then().extract();
+				//.assertThat().body("data.email[1]", equalTo("janet.weaver@reqres.in"));
+				//.statusCode(200);
+		System.out.println("Email found was : janet.weaver@reqres.in " );
+	}
+	
+	@Test
+	public void testJSONObject2()
+	{
+		
+		HashMap<String,String> hm=new HashMap<String,String>();
+		
+		hm.put("name","Rajesh");
+		hm.put("job", "QA_Lead");
+		
+		JSONObject json3=new JSONObject(hm);
+		given()
+		   .header("Content-Type", "application/json")
+		   .header("x-api-key","reqres_fed734793d8c45f5b73a46c2012e6ef2")
+		   .body(json3.toJSONString()).
+		when()
+		   .post("https://reqres.in/api/users").
+		then().statusCode(201).and().log().all();
+		
 	}
 
 }

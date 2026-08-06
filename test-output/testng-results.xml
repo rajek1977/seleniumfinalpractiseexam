@@ -2,19 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-24T18:08:52 IST" name="Default suite" finished-at="2026-07-24T18:09:42 IST" duration-ms="50397">
+  <suite started-at="2026-08-05T18:21:08 IST" name="Default suite" finished-at="2026-08-05T18:21:20 IST" duration-ms="12369">
     <groups>
-      <group name="smoke">
-        <method signature="TestsForTestNG.medicartLogin()[pri:0, instance:selefour.seleniumfourth.TestsForTestNG@f0da945]" name="medicartLogin" class="selefour.seleniumfourth.TestsForTestNG"/>
-      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-07-24T18:08:52 IST" name="Default test" finished-at="2026-07-24T18:09:42 IST" duration-ms="50397">
-      <class name="selefour.seleniumfourth.TestsForTestNG">
-        <test-method signature="medicartLogin()[pri:0, instance:selefour.seleniumfourth.TestsForTestNG@f0da945]" started-at="2026-07-24T18:08:52 IST" name="medicartLogin" finished-at="2026-07-24T18:09:42 IST" duration-ms="50337" status="PASS">
+    <test started-at="2026-08-05T18:21:08 IST" name="Default test" finished-at="2026-08-05T18:21:20 IST" duration-ms="12369">
+      <class name="selefour.seleniumfourth.AlertTest">
+        <test-method signature="testalert()[pri:0, instance:selefour.seleniumfourth.AlertTest@710f4dc7]" started-at="2026-08-05T18:21:08 IST" name="testalert" finished-at="2026-08-05T18:21:20 IST" duration-ms="12313" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- medicartLogin -->
-      </class> <!-- selefour.seleniumfourth.TestsForTestNG -->
+        </test-method> <!-- testalert -->
+      </class> <!-- selefour.seleniumfourth.AlertTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

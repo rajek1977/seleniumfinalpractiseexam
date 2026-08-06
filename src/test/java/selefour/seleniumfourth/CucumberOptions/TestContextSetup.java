@@ -19,8 +19,9 @@ public class TestContextSetup {
 		
 		testBase=new TestBase();
 
-//		System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
-//		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		this.pageObjectManager = new PageObjectManager(testBase.WebDriverManager());
 //		driver.get("https://www.guru99.com/selenium-tutorial.html");
 	}
