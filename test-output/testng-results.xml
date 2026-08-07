@@ -8,15 +8,15 @@
       <![CDATA[rajanand1977@rediffmail.com is logged in]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-08-07T19:11:21 IST" name="Default suite" finished-at="2026-08-07T19:11:43 IST" duration-ms="22678">
+  <suite started-at="2026-08-07T20:54:40 IST" name="Default suite" finished-at="2026-08-07T20:55:02 IST" duration-ms="21950">
     <groups>
       <group name="regression">
         <method signature="Test6TestNG.acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" name="acmeSearch" class="selefour.seleniumfourth.Test6TestNG"/>
       </group> <!-- regression -->
     </groups>
-    <test started-at="2026-08-07T19:11:21 IST" name="Default test" finished-at="2026-08-07T19:11:43 IST" duration-ms="22678">
+    <test started-at="2026-08-07T20:54:40 IST" name="Default test" finished-at="2026-08-07T20:55:02 IST" duration-ms="21950">
       <class name="selefour.seleniumfourth.Test6TestNG">
-        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T19:11:21 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T19:11:33 IST" duration-ms="11403" status="PASS">
+        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T20:54:41 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T20:54:54 IST" duration-ms="12727" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -35,7 +35,7 @@
             </line>
           </reporter-output>
         </test-method> <!-- acmeSearch -->
-        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T19:11:33 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T19:11:43 IST" duration-ms="10381" status="PASS">
+        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T20:54:54 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T20:55:02 IST" duration-ms="8512" status="PASS">
           <params>
             <param index="0">
               <value>
