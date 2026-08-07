@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="selefour.seleniumfourth.AlertTest">
+      <class name="selefour.seleniumfourth.Test6TestNG">
         <methods>
-          <include name="testalert"/>
+          <include name="amazonSearch" invocation-numbers="2 3 4"/>
         </methods>
-      </class> <!-- selefour.seleniumfourth.AlertTest -->
+      </class> <!-- selefour.seleniumfourth.Test6TestNG -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

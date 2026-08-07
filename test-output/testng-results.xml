@@ -1,17 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
+    <line>
+      <![CDATA[rajanand1977@gmail.com is logged in]]>
+    </line>
+    <line>
+      <![CDATA[rajanand1977@rediffmail.com is logged in]]>
+    </line>
   </reporter-output>
-  <suite started-at="2026-08-05T18:21:08 IST" name="Default suite" finished-at="2026-08-05T18:21:20 IST" duration-ms="12369">
+  <suite started-at="2026-08-07T19:11:21 IST" name="Default suite" finished-at="2026-08-07T19:11:43 IST" duration-ms="22678">
     <groups>
+      <group name="regression">
+        <method signature="Test6TestNG.acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" name="acmeSearch" class="selefour.seleniumfourth.Test6TestNG"/>
+      </group> <!-- regression -->
     </groups>
-    <test started-at="2026-08-05T18:21:08 IST" name="Default test" finished-at="2026-08-05T18:21:20 IST" duration-ms="12369">
-      <class name="selefour.seleniumfourth.AlertTest">
-        <test-method signature="testalert()[pri:0, instance:selefour.seleniumfourth.AlertTest@710f4dc7]" started-at="2026-08-05T18:21:08 IST" name="testalert" finished-at="2026-08-05T18:21:20 IST" duration-ms="12313" status="PASS">
+    <test started-at="2026-08-07T19:11:21 IST" name="Default test" finished-at="2026-08-07T19:11:43 IST" duration-ms="22678">
+      <class name="selefour.seleniumfourth.Test6TestNG">
+        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T19:11:21 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T19:11:33 IST" duration-ms="11403" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rajanand1977@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rambo@07]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
+            <line>
+              <![CDATA[rajanand1977@gmail.com is logged in]]>
+            </line>
           </reporter-output>
-        </test-method> <!-- testalert -->
-      </class> <!-- selefour.seleniumfourth.AlertTest -->
+        </test-method> <!-- acmeSearch -->
+        <test-method signature="acmeSearch(java.lang.String,java.lang.String)[pri:0, instance:selefour.seleniumfourth.Test6TestNG@23348b5d]" started-at="2026-08-07T19:11:33 IST" name="acmeSearch" data-provider="inputs" finished-at="2026-08-07T19:11:43 IST" duration-ms="10381" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rajanand1977@rediffmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rambo@07]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[rajanand1977@rediffmail.com is logged in]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- acmeSearch -->
+      </class> <!-- selefour.seleniumfourth.Test6TestNG -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
