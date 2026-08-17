@@ -16,6 +16,8 @@ selefour\seleniumfourth\TestsForTestNG.class
 selefour\seleniumfourth\Pages\TestBase.class
 selefour\seleniumfourth\stepdifinitions\myStepDefinition.class
 selefour\seleniumfourth\Test6TestNG.class
+selefour\seleniumfourth\Test7TestNG.class
 selefour\seleniumfourth\stepdifinitions\myRediffPageStepDefinition.class
+selefour\seleniumfourth\utils\ExcelReader.class
 selefour\seleniumfourth\EbayClass.class
 selefour\seleniumfourth\CucumberOptions\TestContextSetup.class
